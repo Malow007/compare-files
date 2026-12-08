@@ -71,3 +71,18 @@ p, li { color: var(--text); }
 footer { border-top: 1px solid var(--line); padding: 20px 0 32px; color: var(--muted); font-size: 14px; }
 footer .wrap { display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; }
 footer a { color: var(--muted); }
+.cta-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin: 0 0 8px; }
+.shot { margin: 28px 0; }
+.shot.wide { width: min(1000px, calc(100vw - 32px)); margin-left: 50%; transform: translateX(-50%); }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.shot figcaption { color: var(--muted); font-size: 14px; margin-top: 8px; text-align: center; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.pair .shot { margin: 12px 0; }
+table.plans { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 12px 0; font-size: 15px; }
+table.plans th, table.plans td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.plans tr:last-child td { border-bottom: 0; }
+table.plans thead th { font-size: 16px; }
+ol.steps, ul.checks { padding-left: 22px; }
+ol.steps li, ul.checks li { margin: 6px 0; }
+.end { margin-top: 40px; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; text-align: center; }
+.end p { margin: 8px 0; }
